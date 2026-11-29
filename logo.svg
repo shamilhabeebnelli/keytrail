@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <circle cx="64" cy="64" r="60" fill="#0e1117"/>
+  <circle cx="64" cy="64" r="55" fill="none" stroke="#3fb950" stroke-width="3"/>
+  <!-- skeleton key: round bow, horizontal shaft, teeth shaped as the letter N -->
+  <g fill="none" stroke="#3fb950" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="36" cy="56" r="13"/>
+    <path d="M 49 56 L 92 56"/>
+    <path d="M 76 56 L 76 74 M 76 56 L 92 74 M 92 56 L 92 74"/>
+  </g>
+  <circle cx="36" cy="56" r="5" fill="#0e1117"/>
+</svg>
