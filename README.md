@@ -12,7 +12,7 @@ Find every path to a key or value in a JSON document. One small C++17 binary, no
 make            # downloads the pinned parser header (hash-checked), then compiles
 ```
 
-`make` fetches the only dependency, the [nlohmann/json](https://github.com/nlohmann/json) 3.11.3 single header (Fork-and-Use License (permission required to modify)), from a pinned URL and verifies its SHA-256 before compiling, so builds are reproducible. Needs `g++`, `curl` and `sha256sum`. Offline build: place that header at `vendor/json.hpp` yourself first. See [THIRD_PARTY.md](THIRD_PARTY.md).
+`make` fetches the only dependency, the [nlohmann/json](https://github.com/nlohmann/json) 3.11.3 single header (MIT), from a pinned URL and verifies its SHA-256 before compiling, so builds are reproducible. Needs `g++`, `curl` and `sha256sum`. Offline build: place that header at `vendor/json.hpp` yourself first. See [THIRD_PARTY.md](THIRD_PARTY.md).
 
 ## Use
 
@@ -58,7 +58,7 @@ make test       # 17 checks in tests/run.sh (self-contained: fixtures inline)
 
 ## License
 
-Fork-and-Use License (permission required to modify) — see [LICENSE](LICENSE). The nlohmann/json parser header is Fork-and-Use License (permission required to modify) too; see [THIRD_PARTY.md](THIRD_PARTY.md).
+Fork-and-Use License (permission required to modify) - see [LICENSE](LICENSE). The nlohmann/json parser header is MIT licensed; see [THIRD_PARTY.md](THIRD_PARTY.md).
 
 ---
-Copyright © 2026 shamilhabeebnelli. Copying strictly prohibited beyond the Fork-and-Use License (permission required to modify) terms.
+Copyright © 2026 shamilhabeebnelli. Copying strictly prohibited beyond the MIT license terms.
